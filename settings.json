@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "godlymc.aternos.me",
+    "ip": "godlymc.aternos.me:57919",
     "port": 57919,
     "version": "1.20.1",
     "try-creative": false
